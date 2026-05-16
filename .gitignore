@@ -1,0 +1,339 @@
+# ============================================================================
+# .gitignore - Neo4j ReservatiON
+# Hercules Freitas - PECE USP - eEDB-016
+# ============================================================================
+
+# ============================================================================
+# Docker
+# ============================================================================
+# Não versionar volumes de dados do Neo4j (dados podem ser recriados pelo script)
+neo4j_data/
+neo4j_logs/
+neo4j_import/
+neo4j_plugins/
+
+# Docker Compose override (configurações locais)
+docker-compose.override.yml
+
+# ============================================================================
+# Neo4j
+# ============================================================================
+# Arquivos de dados e logs do Neo4j
+data/
+logs/
+import/
+plugins/
+certificates/
+metrics/
+
+# Arquivos de backup
+*.dump
+backups/
+
+# ============================================================================
+# Sistema Operacional
+# ============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================================================
+# IDEs e Editores
+# ============================================================================
+# VSCode
+.vscode/
+*.code-workspace
+.history/
+
+# JetBrains (IntelliJ, PyCharm, etc)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+Session.vim
+Sessionx.vim
+.netrwhist
+*~
+tags
+[._]*.un~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+.org-id-locations
+*_archive
+*_flymake.*
+/eshell/history
+/eshell/lastdir
+/elpa/
+*.rel
+/auto/
+.cask/
+dist/
+flycheck_*.el
+/server/
+.projectile
+.dir-locals.el
+/network-security.data
+
+# ============================================================================
+# Python (caso use scripts Python)
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+
+# ============================================================================
+# Node.js (caso use JavaScript/Node)
+# ============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+.eslintcache
+.node_repl_history
+*.tgz
+.yarn-integrity
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.cache/
+.parcel-cache/
+.next/
+out/
+.nuxt/
+dist/
+.cache/
+.vuepress/dist/
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.vscode-test
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# ============================================================================
+# Variáveis de Ambiente
+# ============================================================================
+# Não versionar .env se contiver dados sensíveis
+# (neste caso está OK porque são dados de desenvolvimento)
+# .env
+
+# Mas sempre ignorar variações locais
+.env.local
+.env.*.local
+.env.production
+.env.secrets
+
+# ============================================================================
+# Logs Gerais
+# ============================================================================
+*.log
+logs/
+*.log.*
+log/
+
+# ============================================================================
+# Arquivos Temporários
+# ============================================================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.backup
+*~
+*.orig
+
+# ============================================================================
+# Arquivos de Dados Grandes
+# ============================================================================
+# CSV, JSON grandes que podem ser gerados
+*.csv
+*.json.gz
+*.tar.gz
+*.zip
+!examples/*.csv
+!examples/*.json
+
+# ============================================================================
+# Documentação Gerada
+# ============================================================================
+# Se usar ferramentas que geram docs HTML
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+
+# ============================================================================
+# Testes e Coverage
+# ============================================================================
+test-results/
+coverage/
+*.lcov
+.nyc_output/
+
+# ============================================================================
+# Certificados e Chaves (NUNCA versionar!)
+# ============================================================================
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+ssl/
+certs/
+
+# ============================================================================
+# Arquivos Específicos do Projeto
+# ============================================================================
+# Se você criar scripts de teste locais
+test-local.sh
+test-*.local.sh
+
+# Arquivos de configuração pessoal
+config.local.*
+settings.local.*
+
+# Resultados de análises
+analysis-results/
+query-results/
+
+# ============================================================================
+# Arquivos de Lock (opcional - alguns preferem versionar)
+# ============================================================================
+# package-lock.json  # Descomente se não quiser versionar
+# yarn.lock          # Descomente se não quiser versionar
+# poetry.lock        # Descomente se não quiser versionar
+
+# ============================================================================
+# Build e Compilação
+# ============================================================================
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.dylib
+
+# ============================================================================
+# Outros
+# ============================================================================
+# Arquivos de sistema
+.fseventsd
+.apdisk
+.Spotlight-V100
+.Trashes
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
